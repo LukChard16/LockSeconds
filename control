@@ -1,0 +1,9 @@
+Package: com.123bnb.lockseconds
+Name: LockSeconds
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Description: 锁屏时钟显示秒，复刻 LSTimeSeconds 0.0.5 的原生外观（不换字体、不覆盖文字）。跟随系统 12/24 小时制，NSTimer 固定 1 秒刷新。
+Maintainer: 123bnb
+Author: 123bnb
+Section: Tweaks
+Depends: mobilesubstrate
