@@ -1,0 +1,4 @@
+#!/bin/sh
+# 重启 SpringBoard 让 dylib 注入生效（等同 respring）
+/usr/bin/killall -9 SpringBoard >/dev/null 2>&1
+exit 0
